@@ -20,6 +20,7 @@
 * <a id="wbc"></a>WBC：全身控制（原机器人术语，文中借指整车协同控制）（Whole-Body Control）
 * <a id="wbem"></a>WBEM：基于Web的企业管理（Web-Based Enterprise Management）
 * <a id="wbs"></a>WBS：工作分解结构（Work Breakdown Structure）
+* <a id="wccp"></a>WCCP：Web缓存通信协议（Web Cache Communication Protocol）
 * <a id="wcf"></a>WCF：Windows通信基础库（Windows Communication Foundation）；Web内容过滤（Web Content Filtering）
 * <a id="wcp"></a>WCP：网站云防护服务（Web Cloud Protection）
 * <a id="wddm"></a>WDDM：窗口显示驱动模型（Windows Display Driver Model）

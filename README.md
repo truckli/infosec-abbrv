@@ -9,7 +9,7 @@
 该列表最初发表于[《网络空间安全体系》（机械工业出版社，2023）](https://item.jd.com/13984284.html)附录部分。经出版社允许，本项目在此基础上持续扩充网络安全缩略词汇，争取做到“一网打尽”，解决广大读者的困扰。
 
 
-当前收录缩略词形**4842**条，词组**6106**条。 
+当前收录缩略词形**4846**条，词组**6112**条。 
 
 
 
@@ -345,27 +345,29 @@
 [iSCSI](I.md#iscsi-c1e) [ISD-P](I.md#isd-x2dp) [ISD-R](I.md#isd-x2dr) [ISDN](I.md#isdn) [ISE](I.md#ise) [ISEAA](I.md#iseaa) [ISecL](I.md#isecl-c13) [ISecL-DC](I.md#isecl-x2ddc-c73)
 [ISECOME](I.md#isecome) [ISG](I.md#isg) [ISID](I.md#isid) [ISIM](I.md#isim) [ISIRT](I.md#isirt) [ISM](I.md#ism) [ISMS](I.md#isms) [ISO](I.md#iso)
 [ISO/IEC](I.md#iso-x2fiec) [ISOC](I.md#isoc) [ISOO](I.md#isoo) [ISOP](I.md#isop) [ISOP-DS](I.md#isop-x2dds) [ISOP-RA](I.md#isop-x2dra) [ISP](I.md#isp) [ISPAB](I.md#ispab)
-[ISPIM](I.md#ispim) [ISPL](I.md#ispl) [ISR](I.md#isr) [ISRD](I.md#isrd) [ISRM](I.md#isrm) [ISRMC](I.md#isrmc) [ISS](I.md#iss) [ISSA](I.md#issa)
-[ISSE](I.md#isse) [ISSM](I.md#issm) [ISSO](I.md#isso) [ISSPM](I.md#isspm) [ISSS](I.md#isss) [IST](I.md#ist) [ISTQB](I.md#istqb) [ISU](I.md#isu)
-[ISV](I.md#isv) [ISW](I.md#isw) [IT](I.md#it) [ITA](I.md#ita) [ITAF](I.md#itaf) [ITAI](I.md#itai) [ITAIP](I.md#itaip) [ITAM](I.md#itam)
-[ITAR](I.md#itar) [ITDG](I.md#itdg) [ITDR](I.md#itdr) [ITES](I.md#ites) [ITF](I.md#itf) [ITG](I.md#itg) [ITGI](I.md#itgi) [ITI](I.md#iti)
-[ITIF](I.md#itif) [ITIL](I.md#itil) [ITL](I.md#itl) [ITM](I.md#itm) [ITMRA](I.md#itmra) [ITOA](I.md#itoa) [ITOM](I.md#itom) [ITOps](I.md#itops-c7)
-[ITRM](I.md#itrm) [ITS](I.md#its) [ITSG](I.md#itsg) [ITSM](I.md#itsm) [ITSMS](I.md#itsms) [ITSS](I.md#itss) [ITSTEC](I.md#itstec) [ITT](I.md#itt)
-[ITU](I.md#itu) [ITU-T](I.md#itu-x2dt) [ITW](I.md#itw) [IV](I.md#iv) [IV&V](I.md#iv-x26v) [IVA](I.md#iva) [IVC](I.md#ivc) [IVI](I.md#ivi)
-[IVP](I.md#ivp) [IVR](I.md#ivr) [IVRS](I.md#ivrs) [IW](I.md#iw) [IW-D](I.md#iw-x2dd) [IWA](I.md#iwa) [IWC](I.md#iwc) [IWG](I.md#iwg)
+[ISPIM](I.md#ispim) [ISPL](I.md#ispl) [ISPM](I.md#ispm) [ISR](I.md#isr) [ISRD](I.md#isrd) [ISRM](I.md#isrm) [ISRMC](I.md#isrmc) [ISS](I.md#iss)
+[ISSA](I.md#issa) [ISSE](I.md#isse) [ISSM](I.md#issm) [ISSO](I.md#isso) [ISSPM](I.md#isspm) [ISSS](I.md#isss) [IST](I.md#ist) [ISTQB](I.md#istqb)
+[ISU](I.md#isu) [ISV](I.md#isv) [ISW](I.md#isw) [IT](I.md#it) [ITA](I.md#ita) [ITAF](I.md#itaf) [ITAI](I.md#itai) [ITAIP](I.md#itaip)
+[ITAM](I.md#itam) [ITAR](I.md#itar) [ITDG](I.md#itdg) [ITDR](I.md#itdr) [ITES](I.md#ites) [ITF](I.md#itf) [ITG](I.md#itg) [ITGI](I.md#itgi)
+[ITI](I.md#iti) [ITIF](I.md#itif) [ITIL](I.md#itil) [ITL](I.md#itl) [ITM](I.md#itm) [ITMRA](I.md#itmra) [ITOA](I.md#itoa) [ITOM](I.md#itom)
+[ITOps](I.md#itops-c7) [ITRM](I.md#itrm) [ITS](I.md#its) [ITSG](I.md#itsg) [ITSM](I.md#itsm) [ITSMS](I.md#itsms) [ITSS](I.md#itss) [ITSTEC](I.md#itstec)
+[ITT](I.md#itt) [ITU](I.md#itu) [ITU-T](I.md#itu-x2dt) [ITW](I.md#itw) [IV](I.md#iv) [IV&V](I.md#iv-x26v) [IVA](I.md#iva) [IVC](I.md#ivc)
+[IVI](I.md#ivi) [IVP](I.md#ivp) [IVR](I.md#ivr) [IVRS](I.md#ivrs) [IW](I.md#iw) [IW-D](I.md#iw-x2dd) [IWA](I.md#iwa) [IWC](I.md#iwc)
+[IWG](I.md#iwg)
 
 ### J
 
-[J-CSIP](J.md#j-x2dcsip) [JA3](J.md#ja3) [JA3S](J.md#ja3s) [JAD](J.md#jad) [JADC2](J.md#jadc2) [JADN](J.md#jadn) [JADO](J.md#jado) [JAOC](J.md#jaoc)
-[JARM](J.md#jarm) [JCAP](J.md#jcap) [JCC2](J.md#jcc2) [JCCC](J.md#jccc) [JCCM](J.md#jccm) [JCDC](J.md#jcdc) [JCE](J.md#jce) [JCIDS](J.md#jcids)
-[JCS](J.md#jcs) [JCWA](J.md#jcwa) [JDBC](J.md#jdbc) [JDI](J.md#jdi) [JDIICS](J.md#jdiics) [JDWP](J.md#jdwp) [JEDI](J.md#jedi) [JFACC](J.md#jfacc)
-[JFAPA](J.md#jfapa) [JFC](J.md#jfc) [JFCC-ISR](J.md#jfcc-x2disr) [JFFS](J.md#jffs) [JFHQ](J.md#jfhq) [JFHQ-C](J.md#jfhq-x2dc) [JFHQ-DoDIN](J.md#jfhq-x2ddodin-c1df) [JIC](J.md#jic)
-[JIE](J.md#jie) [JIEO](J.md#jieo) [JISEC](J.md#jisec) [JIT](J.md#jit) [JIWG](J.md#jiwg) [JKS](J.md#jks) [JMN](J.md#jmn) [JMS](J.md#jms)
-[JMX](J.md#jmx) [JNDI](J.md#jndi) [JOC](J.md#joc) [JOP](J.md#jop) [JOPES](J.md#jopes) [JP](J.md#jp) [JPCERT/CC](J.md#jpcert-x2fcc) [JPEG](J.md#jpeg)
-[JPES](J.md#jpes) [JPO-STC](J.md#jpo-x2dstc) [JR](J.md#jr) [JR/T](J.md#jr-x2ft) [JRASP](J.md#jrasp) [JRE](J.md#jre) [JRSS](J.md#jrss) [JRTF](J.md#jrtf)
-[JS](J.md#js) [JSA](J.md#jsa) [JSC](J.md#jsc) [JSMA](J.md#jsma) [JSON](J.md#json) [JSONL](J.md#jsonl) [JSRC](J.md#jsrc) [JSS](J.md#jss)
-[JT](J.md#jt) [JTAG](J.md#jtag) [JTC](J.md#jtc) [JTF](J.md#jtf) [JTF-CNO](J.md#jtf-x2dcno) [JV](J.md#jv) [JVM](J.md#jvm) [JVN](J.md#jvn)
-[JWCC](J.md#jwcc) [JWE](J.md#jwe) [JWICS](J.md#jwics) [JWID](J.md#jwid) [JWK](J.md#jwk) [JWKS](J.md#jwks) [JWS](J.md#jws) [JWT](J.md#jwt)
+[J-CSIP](J.md#j-x2dcsip) [JA3](J.md#ja3) [JA3S](J.md#ja3s) [JA4](J.md#ja4) [JAD](J.md#jad) [JADC2](J.md#jadc2) [JADN](J.md#jadn) [JADO](J.md#jado)
+[JAOC](J.md#jaoc) [JARM](J.md#jarm) [JCAP](J.md#jcap) [JCC2](J.md#jcc2) [JCCC](J.md#jccc) [JCCM](J.md#jccm) [JCDC](J.md#jcdc) [JCE](J.md#jce)
+[JCIDS](J.md#jcids) [JCS](J.md#jcs) [JCWA](J.md#jcwa) [JDBC](J.md#jdbc) [JDI](J.md#jdi) [JDIICS](J.md#jdiics) [JDWP](J.md#jdwp) [JEDI](J.md#jedi)
+[JFACC](J.md#jfacc) [JFAPA](J.md#jfapa) [JFC](J.md#jfc) [JFCC-ISR](J.md#jfcc-x2disr) [JFFS](J.md#jffs) [JFHQ](J.md#jfhq) [JFHQ-C](J.md#jfhq-x2dc) [JFHQ-DoDIN](J.md#jfhq-x2ddodin-c1df)
+[JIC](J.md#jic) [JIE](J.md#jie) [JIEO](J.md#jieo) [JISEC](J.md#jisec) [JIT](J.md#jit) [JIWG](J.md#jiwg) [JKS](J.md#jks) [JMN](J.md#jmn)
+[JMS](J.md#jms) [JMX](J.md#jmx) [JNDI](J.md#jndi) [JOC](J.md#joc) [JOP](J.md#jop) [JOPES](J.md#jopes) [JP](J.md#jp) [JPCERT/CC](J.md#jpcert-x2fcc)
+[JPEG](J.md#jpeg) [JPES](J.md#jpes) [JPO-STC](J.md#jpo-x2dstc) [JR](J.md#jr) [JR/T](J.md#jr-x2ft) [JRASP](J.md#jrasp) [JRE](J.md#jre) [JRSS](J.md#jrss)
+[JRTF](J.md#jrtf) [JS](J.md#js) [JSA](J.md#jsa) [JSC](J.md#jsc) [JSMA](J.md#jsma) [JSON](J.md#json) [JSONL](J.md#jsonl) [JSRC](J.md#jsrc)
+[JSS](J.md#jss) [JT](J.md#jt) [JTAG](J.md#jtag) [JTC](J.md#jtc) [JTF](J.md#jtf) [JTF-CNO](J.md#jtf-x2dcno) [JV](J.md#jv) [JVM](J.md#jvm)
+[JVN](J.md#jvn) [JWCC](J.md#jwcc) [JWE](J.md#jwe) [JWICS](J.md#jwics) [JWID](J.md#jwid) [JWK](J.md#jwk) [JWKS](J.md#jwks) [JWS](J.md#jws)
+[JWT](J.md#jwt)
 
 ### K
 
@@ -695,15 +697,15 @@
 
 [W3C](W.md#w3c) [WA](W.md#wa) [WAAP](W.md#waap) [WAAPaaS](W.md#waapaas-c4f) [WaaS](W.md#waas-c9) [WAD](W.md#wad) [WAF](W.md#waf) [WAM](W.md#wam)
 [WAN](W.md#wan) [WANET](W.md#wanet) [WAP](W.md#wap) [WAPI](W.md#wapi) [WAR](W.md#war) [WASI](W.md#wasi) [WASM](W.md#wasm) [WASS](W.md#wass)
-[WAVM](W.md#wavm) [WBC](W.md#wbc) [WBEM](W.md#wbem) [WBS](W.md#wbs) [WCF](W.md#wcf) [WCP](W.md#wcp) [WDDM](W.md#wddm) [WDF](W.md#wdf)
-[WDM](W.md#wdm) [WDS](W.md#wds) [WebDAV](W.md#webdav-c39) [WEP](W.md#wep) [WF](W.md#wf) [WFAS](W.md#wfas) [WfMS](W.md#wfms-cd) [WFN](W.md#wfn)
-[WFP](W.md#wfp) [WG](W.md#wg) [WGAN](W.md#wgan) [WGN](W.md#wgn) [WHfB](W.md#whfb-cb) [WIC](W.md#wic) [WIDPS](W.md#widps) [WIDS](W.md#wids)
-[WIF](W.md#wif) [WIM](W.md#wim) [WinRE](W.md#winre-c19) [WinRM](W.md#winrm-c19) [WINS](W.md#wins) [WIPS](W.md#wips) [WiSec](W.md#wisec-c5) [WITS](W.md#wits)
-[WKO](W.md#wko) [WLAN](W.md#wlan) [WLC](W.md#wlc) [WMAN](W.md#wman) [WMI](W.md#wmi) [WMM](W.md#wmm) [WOC](W.md#woc) [WORM](W.md#worm)
-[WoS](W.md#wos-c5) [WoT](W.md#wot-c5) [WOW](W.md#wow) [WPA](W.md#wpa) [WPAN](W.md#wpan) [WPDRRC](W.md#wpdrrc) [WPFS](W.md#wpfs) [WPR](W.md#wpr)
-[WPS](W.md#wps) [WRGRU](W.md#wrgru) [WRR](W.md#wrr) [WRT](W.md#wrt) [WS](W.md#ws) [WSC](W.md#wsc) [WSDL](W.md#wsdl) [WSGI](W.md#wsgi)
-[WSH](W.md#wsh) [WSL](W.md#wsl) [WSN](W.md#wsn) [WSS](W.md#wss) [WSTEP](W.md#wstep) [WSUS](W.md#wsus) [WTLS](W.md#wtls) [WVSS](W.md#wvss)
-[WWAN](W.md#wwan) [WWW](W.md#www) [WYSIWYS](W.md#wysiwys)
+[WAVM](W.md#wavm) [WBC](W.md#wbc) [WBEM](W.md#wbem) [WBS](W.md#wbs) [WCCP](W.md#wccp) [WCF](W.md#wcf) [WCP](W.md#wcp) [WDDM](W.md#wddm)
+[WDF](W.md#wdf) [WDM](W.md#wdm) [WDS](W.md#wds) [WebDAV](W.md#webdav-c39) [WEP](W.md#wep) [WF](W.md#wf) [WFAS](W.md#wfas) [WfMS](W.md#wfms-cd)
+[WFN](W.md#wfn) [WFP](W.md#wfp) [WG](W.md#wg) [WGAN](W.md#wgan) [WGN](W.md#wgn) [WHfB](W.md#whfb-cb) [WIC](W.md#wic) [WIDPS](W.md#widps)
+[WIDS](W.md#wids) [WIF](W.md#wif) [WIM](W.md#wim) [WinRE](W.md#winre-c19) [WinRM](W.md#winrm-c19) [WINS](W.md#wins) [WIPS](W.md#wips) [WiSec](W.md#wisec-c5)
+[WITS](W.md#wits) [WKO](W.md#wko) [WLAN](W.md#wlan) [WLC](W.md#wlc) [WMAN](W.md#wman) [WMI](W.md#wmi) [WMM](W.md#wmm) [WOC](W.md#woc)
+[WORM](W.md#worm) [WoS](W.md#wos-c5) [WoT](W.md#wot-c5) [WOW](W.md#wow) [WPA](W.md#wpa) [WPAN](W.md#wpan) [WPDRRC](W.md#wpdrrc) [WPFS](W.md#wpfs)
+[WPR](W.md#wpr) [WPS](W.md#wps) [WRGRU](W.md#wrgru) [WRR](W.md#wrr) [WRT](W.md#wrt) [WS](W.md#ws) [WSC](W.md#wsc) [WSDL](W.md#wsdl)
+[WSGI](W.md#wsgi) [WSH](W.md#wsh) [WSL](W.md#wsl) [WSN](W.md#wsn) [WSS](W.md#wss) [WSTEP](W.md#wstep) [WSUS](W.md#wsus) [WTLS](W.md#wtls)
+[WVSS](W.md#wvss) [WWAN](W.md#wwan) [WWW](W.md#www) [WYSIWYS](W.md#wysiwys)
 
 ### X
 
@@ -726,8 +728,8 @@
 
 ### 0-9
 
-[16AF](0-9.md#16af) [2B](0-9.md#2b) [2C](0-9.md#2c) [2FA](0-9.md#2fa) [2G](0-9.md#2g) [2SV](0-9.md#2sv) [360SRC](0-9.md#360src) [3A](0-9.md#3a)
-[3C](0-9.md#3c) [3DES](0-9.md#3des) [3DH](0-9.md#3dh) [3G](0-9.md#3g) [3GPP](0-9.md#3gpp) [3W](0-9.md#3w) [4A](0-9.md#4a) [4G](0-9.md#4g)
-[4P](0-9.md#4p) [5A](0-9.md#5a) [5G](0-9.md#5g) [5GC](0-9.md#5gc) [5GSC](0-9.md#5gsc) [5W1H](0-9.md#5w1h) [5W2H](0-9.md#5w2h) [6G](0-9.md#6g)
-[6M](0-9.md#6m) [71SRC](0-9.md#71src) [802.1X](0-9.md#802-x2e1x) [8DPSK](0-9.md#8dpsk)
+[0day](0-9.md#0day-c0) [16AF](0-9.md#16af) [2B](0-9.md#2b) [2C](0-9.md#2c) [2FA](0-9.md#2fa) [2G](0-9.md#2g) [2SV](0-9.md#2sv) [360SRC](0-9.md#360src)
+[3A](0-9.md#3a) [3C](0-9.md#3c) [3DES](0-9.md#3des) [3DH](0-9.md#3dh) [3G](0-9.md#3g) [3GPP](0-9.md#3gpp) [3W](0-9.md#3w) [4A](0-9.md#4a)
+[4G](0-9.md#4g) [4P](0-9.md#4p) [5A](0-9.md#5a) [5G](0-9.md#5g) [5GC](0-9.md#5gc) [5GSC](0-9.md#5gsc) [5W1H](0-9.md#5w1h) [5W2H](0-9.md#5w2h)
+[6G](0-9.md#6g) [6M](0-9.md#6m) [71SRC](0-9.md#71src) [802.1X](0-9.md#802-x2e1x) [8DPSK](0-9.md#8dpsk)
 

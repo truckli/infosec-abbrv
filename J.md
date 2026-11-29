@@ -3,6 +3,7 @@
 * <a id="j-x2dcsip"></a>J-CSIP：日本网络信息共享倡议（Japan Cybersecurity Information Sharing Partnership）
 * <a id="ja3"></a>JA3：JA3指纹（John Althouse, Jeff Atkinson & Josh Atkins）
 * <a id="ja3s"></a>JA3S：JA3S指纹（JA3 Server）
+* <a id="ja4"></a>JA4：JA4指纹（JA4 TLS fingerprint）
 * <a id="jad"></a>JAD：联合应用开发模式（Joint Application Development）
 * <a id="jadc2"></a>JADC2：联合全域指挥控制（Joint All-Domain Command & Control）
 * <a id="jadn"></a>JADN：JSON抽象数据标记（JSON Abstract Data Notation）
