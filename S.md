@@ -15,6 +15,7 @@
 * <a id="sabi"></a>SABI：机密及以下互操作性（Secret & Below Interoperability）
 * <a id="sabsa"></a>SABSA：舍伍德应用业务安全架构（Sherwood Applied Business Security Architecture）
 * <a id="sac"></a>SAC：国家标准化管理委员会（Standardization Administration of the People's Republic of China）
+* <a id="sac-x2ftc28"></a>SAC/TC28：全国信息技术标准化技术委员会（SAC/TC 28）
 * <a id="sacd"></a>SACD：超级音频光盘（Super Audio CD）
 * <a id="sacl"></a>SACL：系统访问控制列表（System Access Control List）
 * <a id="sacm"></a>SACM：安全自动化与持续监控（Security Automation and Continuous Monitoring）

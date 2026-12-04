@@ -90,7 +90,7 @@
 * <a id="pei"></a>PEI：永久设备标识符（Permanent Equipment Identifier）
 * <a id="pek"></a>PEK：平台加密密钥（Platform Encryption Key）
 * <a id="pem"></a>PEM：隐私增强邮件（Privacy Enhanced Mail）
-* <a id="pen"></a>PEN：特权执行禁用（Privileged Execute Never）
+* <a id="pen"></a>PEN：特权执行禁用（Privileged Execute Never）；私有企业编号（Private Enterprise Number）
 * <a id="peo"></a>PEO：项目执行办公室（Program Executive Office）
 * <a id="pep"></a>PEP：策略执行点（Policy Enforcement Point）
 * <a id="peps"></a>PEPS：被动进入被动启动（Passive Entry Passive Start）

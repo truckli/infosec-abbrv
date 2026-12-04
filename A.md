@@ -114,6 +114,7 @@
 * <a id="aha"></a>AHA：美国医院协会（American Hospital Association）
 * <a id="ahas"></a>AHAS：应用高可用服务（Application High Availability Service）
 * <a id="ai-x2dspm"></a>AI-SPM：AI安全姿态管理（AI Security Posture Management）
+* <a id="aic"></a>AIC：智能体身份码（Agent Identity Code）
 * <a id="aica"></a>AICA：自主智能网络防御代理（Autonomous Intelligent Cyber Defense Agent）
 * <a id="aicm"></a>AICM：AI控制矩阵（AI Control Matrix）
 * <a id="aidm"></a>AIDM：应用与基础设施依赖映射（Application And Infrastructure Dependency Mapping）
@@ -123,7 +124,7 @@
 * <a id="aim"></a>AIM：智能恶意软件（Autonomous Intelligent Malware）
 * <a id="aio"></a>AIO：多合一（All-In-One）；异步输入输出（Asynchronous Input/Output）
 * <a id="aios"></a>AIOS：WordPress AIOS插件（All-in-One Security）
-* <a id="aip"></a>AIP：攻击拦截点（Attack Interdiction Point）
+* <a id="aip"></a>AIP：攻击拦截点（Attack Interdiction Point）；智能体互联协议（Agent Interconnection Protocol）
 * <a id="ais"></a>AIS：自动标示共享（Automated Indicator Sharing）；自动化信息系统（Automated Information System）；船载自动识别系统（Automatic Identification System）
 * <a id="aisi"></a>AISI：英国人工智能安全研究所（AI Security Institute）
 * <a id="aismm"></a>AISMM：AI安全成熟度模型（AI Security Maturity Model）

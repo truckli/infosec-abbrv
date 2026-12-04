@@ -56,6 +56,7 @@
 * <a id="uk"></a>UK：用户类密钥（User Key）
 * <a id="ukas"></a>UKAS：英国国家认可局（United Kingdom Accreditation Service）
 * <a id="ukri"></a>UKRI：英国国家研究与创新署（UK Research and Innovation）
+* <a id="ulid"></a>ULID：通用字典序可排序标识符（Universally Lexicographically Sortable Identifier）
 * <a id="uma"></a>UMA：统一内存架构（Unified Memory Architecture）
 * <a id="umd"></a>UMD：马里兰大学（University of Maryland）
 * <a id="umdf"></a>UMDF：用户态驱动框架（User-Mode Driver Framework）
